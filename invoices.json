@@ -1,0 +1,18 @@
+[
+    {
+        "id": "31f8f828-9077-4ba5-b2b7-c3c07486686c",
+        "tenant_id": "t1",
+        "customer_name": "ABC Corp",
+        "amount": 1500,
+        "status": "pending",
+        "created_at": "2026-07-01T22:55:18.678643"
+    },
+    {
+        "id": "88c23d02-aaa1-4ae6-806f-0cbf4da4d4d7",
+        "tenant_id": "t2",
+        "customer_name": "ABC Corp",
+        "amount": 1500,
+        "status": "pending",
+        "created_at": "2026-07-01T22:55:28.989675"
+    }
+]
